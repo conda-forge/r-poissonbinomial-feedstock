@@ -3,7 +3,7 @@
 
 package:
   name: r-poissonbinomial
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 76dc2b362fed728da1c4da34ba20dfb484d78c989a6263226c73d05aa944d048
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
